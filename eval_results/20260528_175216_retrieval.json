@@ -1,0 +1,38 @@
+{
+  "dense_only": {
+    "recall@1": 0.8,
+    "recall@3": 0.98,
+    "recall@5": 0.98,
+    "recall@10": 0.98,
+    "mrr": 0.89,
+    "n": 50,
+    "elapsed_sec": 11.9
+  },
+  "bm25_only": {
+    "recall@1": 0.84,
+    "recall@3": 0.96,
+    "recall@5": 0.98,
+    "recall@10": 0.98,
+    "mrr": 0.8973,
+    "n": 50,
+    "elapsed_sec": 0.7
+  },
+  "hybrid": {
+    "recall@1": 0.96,
+    "recall@3": 0.98,
+    "recall@5": 0.98,
+    "recall@10": 0.98,
+    "mrr": 0.97,
+    "n": 50,
+    "elapsed_sec": 1.5
+  },
+  "hybrid_rerank": {
+    "recall@1": 0.96,
+    "recall@3": 0.98,
+    "recall@5": 0.98,
+    "recall@10": 0.98,
+    "mrr": 0.97,
+    "n": 50,
+    "elapsed_sec": 197.5
+  }
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual env
+.venv
+
+# Env vars / secrets
+.env
+.env.local
+
+# 인덱스 산출물은 git LFS로 추적 (.gitattributes 참고)
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Eval outputs — 결과 JSON은 포트폴리오 자산이라 트래킹 유지

@@ -1,0 +1,54 @@
+[project]
+name = "fin-rag-assistant"
+version = "0.1.0"
+description = "금융감독원 정책 RAG 챗봇 — 시민/공무원을 위한 금융 정보 도우미"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # LLM
+    "anthropic>=0.39.0",
+    # Vector DB
+    "chromadb>=0.5.0",
+    # Embeddings
+    "sentence-transformers>=3.0.0",
+    # Hybrid retrieval
+    "rank-bm25>=0.2.2",
+    "kiwipiepy>=0.18.0",  # Korean tokenizer
+    # UI
+    "streamlit>=1.40.0",
+    # Data collection
+    "requests>=2.32.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    # Utils
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.9.0",
+    "pandas>=2.2.0",
+    "tqdm>=4.66.0",
+    "tenacity>=9.0.0",  # retry logic
+    "pymupdf>=1.27.2.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.7.0",
+    "mypy>=1.13.0",
+    "ipykernel>=6.29.0",
+    "jupyter>=1.1.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
